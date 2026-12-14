@@ -2,8 +2,12 @@ import { LINKS } from './config.js'
 import imgTripverse from './assets/site-tripverse.webp'
 import imgBarbearia from './assets/site-barbearia.jpg'
 import imgFitzoneSite from './assets/site-fitzone.webp'
+import imgSantuario from './assets/site-santuario.webp'
+import imgSinapse from './assets/site-sinapse.webp'
+import imgWordburger from './assets/site-wordburger.webp'
 import imgFitzonePainel from './assets/proj-fitzone.png'
 import imgConecta from './assets/proj-conecta.png'
+import imgUpaon from './assets/proj-upaon.webp'
 
 // ===== Seção 4 — Sites =====
 // video: caminho do vídeo showcase (webm/mp4). Enquanto não houver, o card usa a imagem.
@@ -33,6 +37,32 @@ export const SITES = [
     poster: null,
     image: imgFitzoneSite,
   },
+  // Santuário e WordBurger: só o link do deploy, sem expor o repositório.
+  {
+    key: 'santuario',
+    url: 'https://santuariodaconceicao.com.br',
+    github: null,
+    video: null,
+    poster: null,
+    image: imgSantuario,
+    featured: true,
+  },
+  {
+    key: 'sinapse',
+    url: 'https://projeto-sinapse-site.vercel.app',
+    github: `${LINKS.github}/sinapse`,
+    video: null,
+    poster: null,
+    image: imgSinapse,
+  },
+  {
+    key: 'wordburger',
+    url: 'https://wordburger.vercel.app',
+    github: null,
+    video: null,
+    poster: null,
+    image: imgWordburger,
+  },
 ]
 
 // ===== Seção 5 — Projetos =====
@@ -54,12 +84,11 @@ export const PROJECTS = [
     image: imgConecta,
   },
   {
-    key: 'imobiliaria',
-    wip: true,
-    tags: ['Java', 'Spring Boot', 'Spring Security', 'JPA', 'MySQL'],
-    github: `${LINKS.github}/Imobiliaria-API`,
+    key: 'upaon',
+    tags: ['Java 21', 'Spring Boot', 'Spring Security', 'JPA', 'MySQL', 'Flyway', 'React', 'TypeScript'],
+    github: `${LINKS.github}/Upaon-imobiliaria`,
     live: null,
-    image: null,
+    image: imgUpaon,
   },
 ]
 

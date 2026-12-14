@@ -98,6 +98,21 @@
         "name": "FitZone",
         "niche": "Academia",
         "highlight": "Planos, aulas e reserva de espaços."
+      },
+      "santuario": {
+        "name": "Santuário da Conceição",
+        "niche": "Santuário católico",
+        "highlight": "Próxima missa do dia em destaque, horários, festejo e pedido de intenções online."
+      },
+      "sinapse": {
+        "name": "Sinapse",
+        "niche": "Clínica de psicologia",
+        "highlight": "Triagem e agendamento em 5 passos, com agenda por profissional e confirmação pelo WhatsApp."
+      },
+      "wordburger": {
+        "name": "WordBurger",
+        "niche": "Hamburgueria",
+        "highlight": "Cardápio com carrinho que envia o pedido pronto para o WhatsApp."
       }
     }
   },
@@ -119,9 +134,9 @@
         "name": "Conecta Líderes",
         "desc": "Plataforma criada em equipe no Hackathon EQT Lab: Next.js, TypeScript, PostgreSQL e IA."
       },
-      "imobiliaria": {
-        "name": "Imobiliária API",
-        "desc": "API REST de imobiliária com autenticação via Spring Security."
+      "upaon": {
+        "name": "Upaon Imobiliária",
+        "desc": "Sistema de imobiliária de São Luís: API REST em Spring Boot com login por perfil (ADMIN, ATENDENTE, CLIENTE), bloqueio de locações sobrepostas e cálculo do valor, mais um painel em React com catálogo de imóveis, locações e aluguéis."
       }
     }
   },

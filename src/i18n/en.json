@@ -98,6 +98,21 @@
         "name": "FitZone",
         "niche": "Gym",
         "highlight": "Plans, classes and space booking."
+      },
+      "santuario": {
+        "name": "Santuário da Conceição",
+        "niche": "Catholic shrine",
+        "highlight": "Today's next Mass up front, schedules, the patron feast and online Mass intention requests."
+      },
+      "sinapse": {
+        "name": "Sinapse",
+        "niche": "Psychology clinic",
+        "highlight": "Screening and 5-step booking, with per-therapist schedules and WhatsApp confirmation."
+      },
+      "wordburger": {
+        "name": "WordBurger",
+        "niche": "Burger joint",
+        "highlight": "Menu with a cart that sends the finished order to WhatsApp."
       }
     }
   },
@@ -119,9 +134,9 @@
         "name": "Conecta Líderes",
         "desc": "Platform built with a team at the EQT Lab Hackathon: Next.js, TypeScript, PostgreSQL and AI."
       },
-      "imobiliaria": {
-        "name": "Real Estate API",
-        "desc": "REST API for a real estate agency with Spring Security authentication."
+      "upaon": {
+        "name": "Upaon Imobiliária",
+        "desc": "Real estate system for São Luís: a Spring Boot REST API with role-based login (ADMIN, ATTENDANT, CLIENT), protection against overlapping rentals and price calculation, plus a React dashboard with a property catalog, rentals and payments."
       }
     }
   },

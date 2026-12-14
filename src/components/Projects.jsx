@@ -5,7 +5,7 @@ import { PROJECTS } from '../data.js'
 import { LINKS } from '../config.js'
 import './projects.css'
 
-const INITIALS = { fitzone: 'FZ', conecta: 'CL', imobiliaria: 'IA' }
+const INITIALS = { fitzone: 'FZ', conecta: 'CL', upaon: 'UP' }
 
 function ProjectCard({ p, info, texts }) {
   return (
