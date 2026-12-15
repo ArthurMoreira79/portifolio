@@ -64,7 +64,7 @@ Um botão flutuante de WhatsApp fica disponível em todas as seções.
 | Projeto | O que é | Tecnologias | Repositório |
 |---|---|---|---|
 | FitZone | Sistema de gestão de academia que evoluiu em 6 versões, de POO no console até API + front-end, com testes e CI | Java 21 · Spring Boot · React · MySQL · Flyway · JUnit | [FitZone](https://github.com/ArthurMoreira79/FitZone) |
-| Conecta Líderes | Plataforma criada em equipe no Hackathon EQT Lab | Next.js · TypeScript · PostgreSQL · Drizzle · Gemini | [EqtLab-ConectaLideres](https://github.com/ArthurMoreira79/EqtLab-ConectaLideres) |
+| Conecta Líderes | Plataforma criada em equipe no hackathon de uma empresa de energia elétrica | Next.js · TypeScript · PostgreSQL · Drizzle · Gemini | [Conecta-Lideres](https://github.com/ArthurMoreira79/Conecta-Lideres) |
 | Upaon Imobiliária | Sistema de imobiliária de São Luís: API REST com login por perfil, regras de locação e painel web | Java 21 · Spring Boot · Spring Security · JPA · MySQL · Flyway · React · TypeScript | [Upaon-imobiliaria](https://github.com/ArthurMoreira79/Upaon-imobiliaria) |
 
 ---

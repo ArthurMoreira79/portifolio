@@ -79,7 +79,7 @@ export const PROJECTS = [
   {
     key: 'conecta',
     tags: ['Next.js', 'TypeScript', 'PostgreSQL', 'Drizzle', 'IA (Gemini)'],
-    github: `${LINKS.github}/EqtLab-ConectaLideres`,
+    github: `${LINKS.github}/Conecta-Lideres`,
     live: 'https://conecta-lideres-eqtlab.vercel.app',
     image: imgConecta,
   },

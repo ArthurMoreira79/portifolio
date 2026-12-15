@@ -68,7 +68,7 @@ O fundo da foto é um degradê de azul-aço escuro, no topo, até um verde-acinz
 | 0 | Abertura: carregamento + tela de título | — | Primeira impressão cinematográfica |
 | 1 | Barra superior + menu | — | Navegação, redes, idioma e tema |
 | 2 | Hero + Sobre mim | Início | Entrada cinematográfica: quem sou eu |
-| 3 | Trajetória e eventos | Sobre | IFMA, objetivos, Hackathon EQT Lab |
+| 3 | Trajetória e eventos | Sobre | IFMA, objetivos, hackathon |
 | 4 | Sites que saíram do zero | Sites | **Destaque principal**: sites rodando |
 | 5 | Sistemas e projetos | Projetos | FitZone, Conecta Líderes, Imobiliária API |
 | 6 | Stack | Stack | Tecnologias divididas por função |
@@ -146,11 +146,11 @@ Referência: portfólio "Portfolio 2025" enviado pelo Arthur, com tela de títul
 - **Linha do tempo vertical**, com pontos que acendem conforme o scroll:
   - **Abr/2025:** início em Sistemas de Informação no IFMA – Campus Monte Castelo
   - **2025–2026:** de C e Java no console até APIs com Spring Boot e front-ends em React
-  - **Hackathon Equatorial (EQT Lab):** desenvolvimento do Conecta Líderes em equipe
+  - **Hackathon de uma empresa de energia elétrica:** desenvolvimento do Conecta Líderes em equipe
   - **Nov/2026:** primeiro site vendido para um cliente real
   - **Hoje:** 4º período, buscando o primeiro estágio e novos projetos de sites
 - **Objetivos:** um bloco curto, "Para onde estou indo": estágio em desenvolvimento full stack e sites para negócios.
-- **Card de evento:** foto do Hackathon EQT Lab (`assets/hackathon-eqtlab.webp`), título, uma linha sobre o desafio "Futuro Líderes" e um link para o Conecta Líderes. A foto se revela com *mask reveal* no scroll.
+- **Card de evento:** sem foto; tag, título, uma linha sobre o hackathon de uma empresa de energia elétrica e um link para o Conecta Líderes.
 - Estrutura pronta para receber novos eventos, um card por evento.
 
 ### 4. Sites que saíram do zero (destaque principal)
@@ -181,7 +181,7 @@ Referência: portfólio "Portfolio 2025" enviado pelo Arthur, com tela de títul
 | Projeto | O que mostrar | Links |
 |---|---|---|
 | **FitZone** | Gestão de academia; evolução em 6 versões (de POO no console até API Spring Boot + React); 29 testes, CI | GitHub |
-| **Conecta Líderes** | Hackathon EQT Lab, em equipe; Next.js, TypeScript, PostgreSQL, IA | Site no ar + GitHub |
+| **Conecta Líderes** | Hackathon de uma empresa de energia elétrica, em equipe; Next.js, TypeScript, PostgreSQL, IA | Site no ar + GitHub |
 | **Imobiliária API** | API REST com Spring Security · selo **"em desenvolvimento"** | GitHub |
 
 - **Card:** imagem/print, tags de tecnologia em mono e botões **"Ver no GitHub"** e **"Ver no ar"** (quando houver).
@@ -284,7 +284,6 @@ Passo a passo numerado, com uma linha `--glow` que liga as etapas e vai se "dese
 | Arquivo | Uso |
 |---|---|
 | `perfil.jpg` / `perfil.webp` | Foto do hero (867×1024) |
-| `hackathon-eqtlab.webp` | Card do evento na trajetória (otimizada, 1600 px) |
 
 ---
 
