@@ -71,7 +71,8 @@
     "goalsText": "A full stack development internship and websites that help real businesses sell more.",
     "eventTitle": "Power utility hackathon",
     "eventText": "At a hackathon run by an electric power company, our team created Conecta Líderes, a leadership training platform.",
-    "eventLink": "See Conecta Líderes"
+    "eventLink": "See Conecta Líderes",
+    "eventAlt": "Hackathon team together at the event"
   },
   "sites": {
     "label": "02 / Websites",

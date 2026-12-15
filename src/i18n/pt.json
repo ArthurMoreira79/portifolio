@@ -71,7 +71,8 @@
     "goalsText": "Estágio em desenvolvimento full stack e sites que ajudam negócios reais a vender mais.",
     "eventTitle": "Hackathon de energia elétrica",
     "eventText": "Em um hackathon de uma empresa de energia elétrica, nossa equipe criou o Conecta Líderes, uma plataforma de formação de líderes.",
-    "eventLink": "Ver o Conecta Líderes"
+    "eventLink": "Ver o Conecta Líderes",
+    "eventAlt": "Equipe do hackathon reunida no evento"
   },
   "sites": {
     "label": "02 / Sites",

@@ -150,7 +150,7 @@ Referência: portfólio "Portfolio 2025" enviado pelo Arthur, com tela de títul
   - **Nov/2026:** primeiro site vendido para um cliente real
   - **Hoje:** 4º período, buscando o primeiro estágio e novos projetos de sites
 - **Objetivos:** um bloco curto, "Para onde estou indo": estágio em desenvolvimento full stack e sites para negócios.
-- **Card de evento:** sem foto; tag, título, uma linha sobre o hackathon de uma empresa de energia elétrica e um link para o Conecta Líderes.
+- **Card de evento:** foto do hackathon (`assets/hackathon-eqtlab.jpg`), título, uma linha sobre o hackathon de uma empresa de energia elétrica e um link para o Conecta Líderes. A foto se revela com *mask reveal* no scroll.
 - Estrutura pronta para receber novos eventos, um card por evento.
 
 ### 4. Sites que saíram do zero (destaque principal)
